@@ -3,9 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
     <title>Projectes | Atanas Z.M.</title>
 </head>
 <body>
+    <div class="window">
+        <header class="topbar">
+            <div class="window-controls" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <nav class="tabs" aria-label="Navegació principal">
+                <a href="index.html" class="tab">portfolio.html</a>
+                <a href="sobre-mi.html" class="tab">sobre-mi.html</a>
+                <a href="projectes.html" class="tab active" aria-current="page">projectes.html</a>
+            </nav>
+        </header>
 
+        <main class="layout">
+            <aside class="sidebar">
+                <div class="brand-block">
+                    <p class="label">EXPLORADOR</p>
+                    <p class="brand-name">Atanas</p>
+                </div>
+
+                <ul class="menu">
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="sobre-mi.html">Sobre mi</a></li>
+                    <li class="active"><a href="projectes.html" aria-current="page">Projectes</a></li>
+                    <li><a href="contacte.html">Contacte</a></li>
+                </ul>
+
+                <div class="stack-box">
+                    <p class="label">INTERESSOS</p>
+                    <div class="stack-list">
+                        <span>Ciberseguretat</span>
+                        <span>Linux</span>
+                        <span>Xarxes</span>
+                        <span>Seguretat</span>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="content">
+                <div class="hero-card">
+                    <p class="eyebrow">// projectes</p>
+                    <h1>El que estic <span>creant</span></h1>
+                    <p class="lead">Una selecció de projectes i pràctiques relacionats amb el desenvolupament web, els sistemes i les xarxes.</p>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <p class="label">DESENVOLUPAMENT WEB</p>
+                        <h2>Portafolis personal</h2>
+                        <p>Un espai web per presentar qui soc, què m'interessa i els projectes que vaig fent. Dissenyat per adaptar-se a diferents mides de pantalla.</p>
+                        <div class="stack-list" aria-label="Tecnologies">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <p class="label">SISTEMES</p>
+                        <h2>Pràctiques amb Linux</h2>
+                        <p>Exercicis d'administració de sistemes per aprendre a treballar amb la terminal, els fitxers i les eines de Linux.</p>
+                        <div class="stack-list" aria-label="Temes">
+                            <span>Linux</span>
+                            <span>Terminal</span>
+                            <span>Sistemes</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <p class="label">XARXES I SEGURETAT</p>
+                        <h2>Laboratori de xarxes</h2>
+                        <p>Pràctiques en entorns controlats per entendre com es comuniquen els dispositius i aprendre els fonaments de la seguretat.</p>
+                        <div class="stack-list" aria-label="Temes">
+                            <span>Xarxes</span>
+                            <span>Ciberseguretat</span>
+                            <span>Aprenentatge</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Fet per Atanas Z.M.</p>
+        </footer>
+    </div>
 </body>
 </html>
